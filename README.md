@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm Ingrid Mornac 👋
 
 # 💫 About Me:
 🔭 I’m working as a Digital trainer<br>👯 I’m looking to collaborate on current educational requirement<br>🌱 I’m currently learning web development to develop innovative and effective programs<br>⚡ Fun fact: I'm a trainer, and I'm a trainee... 
